@@ -1,0 +1,5 @@
+# Mount the eye-comfort dark backgrounds into any DSH profile that lists
+# this package in `dsh.profile.bundles`.
+- insert:
+    - id: eye-theme
+      name: 'dsh-eye-theme'
