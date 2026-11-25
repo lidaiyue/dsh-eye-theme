@@ -1,7 +1,7 @@
 {
   "name": "dsh-eye-theme",
-  "version": "1.2.3",
-  "description": "Eye-comfort dark backgrounds: ink, flat gray, and IDEA dark. Light mode and status colors stay unchanged.",
+  "version": "1.4.0",
+  "description": "Eye-comfort dark backgrounds (ink, flat gray, IDEA dark), a Codex-like 430 interface font weight, and a configurable chat line height. Light mode and status colors stay unchanged.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
