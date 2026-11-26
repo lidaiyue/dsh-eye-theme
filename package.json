@@ -13,6 +13,7 @@
     "lib/index.js",
     "lib/client.js",
     "cordis.patch.yml",
+    "README.md",
     "preview.png",
     "LICENSE"
   ],
@@ -32,6 +33,14 @@
   },
   "license": "MIT",
   "author": "lidaiyue",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lidaiyue/dsh-eye-theme.git"
+  },
+  "homepage": "https://github.com/lidaiyue/dsh-eye-theme#readme",
+  "bugs": {
+    "url": "https://github.com/lidaiyue/dsh-eye-theme/issues"
+  },
   "peerDependencies": {
     "react": "^18.2.0"
   },
