@@ -2,6 +2,8 @@
 
 Eye-comfort dark background, a Codex-like 430 interface font weight, and a configurable chat line height for DeepSeek Harness Web. Light mode, and every status color, stays exactly as shipped.
 
+![A DSH Web session](screenshots/eye-theme.png)
+
 ## 它做什么
 
 把内置的深色底（`#151517` 带冷蓝偏色，正文对比度约 17.5:1）换成更柔和的松烟，并可选地调整界面字重和聊天行高。
