@@ -3,6 +3,9 @@
   "version": "2.0.0",
   "description": "Eye-comfort dark background (ink), a Codex-like 430 interface font weight, and a configurable chat line height. Light mode and status colors stay unchanged.",
   "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",
@@ -29,6 +32,9 @@
         "@deepseek-ai/dsh-client-ui-settings-general"
       ]
     }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
   },
   "license": "MIT",
   "author": "lidaiyue",
