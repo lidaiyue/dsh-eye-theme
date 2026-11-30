@@ -1,6 +1,6 @@
 # dsh-eye-theme
 
-Eye-comfort dark background, a Codex-like 430 interface font weight, and a configurable chat line height for DeepSeek Harness Web. Light mode, and every status color, stays exactly as shipped.
+Eye-comfort dark background, a 430 interface font weight, and a configurable chat line height for DeepSeek Harness Web. Light mode, and every status color, stays exactly as shipped.
 
 ![A DSH Web session](screenshots/eye-theme.png)
 
@@ -9,7 +9,7 @@ Eye-comfort dark background, a Codex-like 430 interface font weight, and a confi
 把内置的深色底（`#151517` 带冷蓝偏色，正文对比度约 17.5:1）换成更柔和的松烟，并可选地调整界面字重和聊天行高。
 
 - **背景**：松烟——侧栏与会话同色，去掉侧栏那条更暗的黑带。也可以选「原色」保留内置深色。
-- **界面字重**：默认 400、430（Codex 的粗细）、450、500。整界面生效；标题与粗体（500 及以上）保持原档，代码字体不动（等宽字体不是可变字重，430 会被吸到 Medium 而变粗）。
+- **界面字重**：默认 400、430、450、500。整界面生效；标题与粗体（500 及以上）保持原档，代码字体不动（等宽字体不是可变字重，430 会被吸到 Medium 而变粗）。
 - **聊天行高**：默认、紧凑（−4px）、更紧凑（−6px）。只收行盒：字号、图标尺寸、行高另算的控件都不变，是阅读密度选择而不是缩放。
 - 浅色主题与所有状态色（成功/警告/危险）不参与覆盖。
 

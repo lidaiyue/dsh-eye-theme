@@ -1,7 +1,7 @@
 {
   "name": "dsh-eye-theme",
   "version": "2.0.0",
-  "description": "Eye-comfort dark background (ink), a Codex-like 430 interface font weight, and a configurable chat line height. Light mode and status colors stay unchanged.",
+  "description": "Eye-comfort dark background (ink), a 430 interface font weight, and a configurable chat line height. Light mode and status colors stay unchanged.",
   "type": "module",
   "engines": {
     "node": ">=22.19.0"
