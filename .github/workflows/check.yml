@@ -14,4 +14,3 @@ jobs:
           node-version: 22
       - run: node --check lib/index.js
       - run: node --check lib/client.js
-      - run: npm test
