@@ -1,6 +1,6 @@
 {
   "name": "dsh-eye-theme",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "Eye-comfort dark backgrounds (ink, and the terminal's Clear Dark blue-gray), a 430 interface font weight, and a configurable chat line height. Light mode and status colors stay unchanged.",
   "type": "module",
   "engines": {
@@ -44,7 +44,7 @@
     "url": "https://github.com/lidaiyue/dsh-eye-theme/issues"
   },
   "peerDependencies": {
-    "react": "^18.2.0"
+    "react": "^18.2.0 || ^19.3.1"
   },
   "keywords": [
     "dsh",
