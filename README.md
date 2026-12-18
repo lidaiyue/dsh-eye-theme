@@ -16,13 +16,11 @@ Eye-comfort dark background, a 430 interface font weight, and a configurable cha
 ## 安装
 
 ```sh
-dsh plugin --profile web add /absolute/path/to/dsh-eye-theme
-```
+# 从 npm 安装
+dsh plugin --profile web add dsh-eye-theme
 
-或用 Git 直装：
-
-```sh
-dsh plugin --profile web add github:lidaiyue/dsh-eye-theme
+# 更新到最新版本
+dsh plugin --profile web add dsh-eye-theme@latest
 ```
 
 改完重启 DSH Web。设置项在 **设置 → 通用 → 背景、字重与行高**，选择存在本机 `localStorage`（`dsh.eye-theme`、`dsh.eye-theme.weight`、`dsh.eye-theme.line`），不写进 profile。
