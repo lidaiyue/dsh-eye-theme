@@ -1,7 +1,7 @@
 {
   "name": "dsh-eye-theme",
-  "version": "2.3.3",
-  "description": "Eye-comfort dark backgrounds (ink, and the terminal's Clear Dark blue-gray), a 430 interface font weight, and a configurable chat line height. Light mode and status colors stay unchanged.",
+  "version": "2.3.4",
+  "description": "Eye-comfort dark backgrounds (ink, and the terminal's Clear Dark blue-gray), a configurable interface font weight (default 500), and a configurable chat line height. Light mode and status colors stay unchanged.",
   "type": "module",
   "engines": {
     "node": ">=22.19.0"
@@ -15,10 +15,15 @@
   "files": [
     "lib/index.js",
     "lib/client.js",
+    "docs",
     "cordis.patch.yml",
     "README.md",
     "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
